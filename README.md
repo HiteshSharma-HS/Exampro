@@ -70,3 +70,4 @@ Student: `GET /api/student/dashboard|exams|history|results`, `GET /api/student/e
 - Footer contact details, social links, testimonials and landing statistics fallback are clearly marked placeholders/samples. Replace them with real content.
 - Total marks are calculated from per-question marks rather than typed in separately, so they can never disagree with the questions.
 - Updated for deploymen
+- Deployment update
